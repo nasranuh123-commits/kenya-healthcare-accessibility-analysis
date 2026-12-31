@@ -1,0 +1,8 @@
+dataset,field_name,source_column,meaning,data_type,cleaning_rule,quality_or_privacy_note
+facility,county,,,text,standardise spelling and whitespace,Do not infer missing county
+facility,facility_type,,,text,standardise categories,Keep original value in raw file
+facility,ownership,,,text,standardise categories,Keep unknown values explicit
+facility,services,,,text,inspect source structure,Do not infer specialist availability
+population,county,,,text,standardise spelling and whitespace,Use census reference year
+population,population,,,number,convert to numeric,Retain source year and unit
+practitioner,specialty,,,text,standardise categories,Do not publish personal identifiers

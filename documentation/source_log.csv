@@ -1,0 +1,5 @@
+source_name,source_url,dataset_or_document,download_date,reference_year,filters_or_notes,licence_or_terms,local_filename
+KNBS,https://www.knbs.or.ke/reports/kenya-census-2019/,2019 Kenya Population and Housing Census,,,,,
+KMHFR,https://kmhfr.health.go.ke/public/facilities,Public health facility directory/export,,,,,
+KMPDC,https://registers.kmpdc.go.ke/localPractitioners/getLicensedMedicalPractitioners/,Licensed practitioners register,,,,,
+Kenya Health Labour Market Analysis,https://www.labourmarket.go.ke/media/resources/Final_Kenya_HLMA_Report_2023_v8.pdf,Health workforce report,,2021 workforce reference data,Published 2023; verify table definitions before use,,
